@@ -275,7 +275,7 @@ namespace Calculator
         private void textBox1_KeyPress(object sender, KeyPressEventArgs e)
         {
             char ch = e.KeyChar;
-            if(char.IsLetter(ch))
+            if (char.IsLetter(ch))
             {
                 e.Handled = true;
             }
